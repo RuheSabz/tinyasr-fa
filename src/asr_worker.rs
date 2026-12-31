@@ -364,7 +364,7 @@ fn handle_tinyasr_events(
                     let _ = ui_tx.send(AsrEvent::ReplaceAll(text));
                 }
             }
-            tinyasr::Event::Language(_) | tinyasr::Event::Eou { .. } => {}
+            _ => {}
         }
     }
 }
